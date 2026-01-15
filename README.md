@@ -319,3 +319,234 @@ Success is:
 Closing Note
 
 Fedora-QUENNE is an exploration into how infrastructure could think, not a claim that it already does.
+
+CONTRIBUTING.md
+
+Contributing to Fedora-QUENNE
+
+Thank you for your interest in contributing to Fedora-QUENNE.
+
+Fedora-QUENNE is an experimental research project exploring intent-based governance and cognitive control mechanisms on Linux systems. Contributions are welcome from researchers, engineers, students, and documentation writers who share an interest in these topics.
+
+⸻
+
+Project Scope
+
+Before contributing, please note:
+   •   Fedora-QUENNE is not production software
+   •   The project prioritizes clarity, correctness, and learning over speed
+   •   Contributions should support research, experimentation, or documentation
+   •   This project does not replace or modify Fedora governance or core components
+
+⸻
+
+Ways to Contribute
+
+You can contribute in several ways:
+
+1. Code Contributions
+   •   Prototype implementations
+   •   Experimental control-plane logic
+   •   Telemetry collection (eBPF, metrics)
+   •   Simulation or test tooling
+
+2. Documentation
+   •   Architecture clarifications
+   •   Design rationale
+   •   Diagrams and examples
+   •   Editing for clarity and accuracy
+
+3. Research & Design
+   •   Propose alternative models or approaches
+   •   Review architectural assumptions
+   •   Share references to relevant academic or industry work
+
+4. Testing & Experiments
+   •   Reproducible experiments
+   •   Failure scenario testing
+   •   Performance measurement frameworks
+
+5. Discussion & Feedback
+   •   Participate in GitHub Discussions
+   •   Ask questions
+   •   Provide constructive critique
+
+⸻
+
+Contribution Guidelines
+
+General Expectations
+   •   Be respectful and professional
+   •   Assume good intent
+   •   Focus on ideas, not individuals
+   •   Keep discussions technical and evidence-based
+
+Coding Standards
+   •   Follow existing project structure
+   •   Prefer clarity over cleverness
+   •   Document experimental assumptions
+   •   Avoid hard-coded claims or benchmarks without context
+
+Documentation Standards
+   •   Use clear, neutral language
+   •   Avoid marketing or promotional tone
+   •   Distinguish concept, prototype, and hypothesis
+
+⸻
+
+Development Workflow
+	1.	Fork the repository
+	2.	Create a feature branch
+git checkout -b feature/your-feature-name
+
+
+	3.	Make your changes
+	4.	Add or update documentation as needed
+	5.	Run tests (if applicable)
+	6.	Commit with a clear message
+
+git commit -m "docs: clarify intent governance layer"
+
+
+	7.	Open a Pull Request with:
+      •   Purpose of the change
+      •   Scope and limitations
+      •   Any open questions
+
+⸻
+
+Review Process
+
+Pull requests are reviewed with attention to:
+   •   Architectural consistency
+   •   Research value
+   •   Clarity of explanation
+   •   Alignment with project scope
+
+Not all proposals will be merged, but all thoughtful contributions will be considered and discussed respectfully.
+
+⸻
+
+Code of Conduct
+
+This project follows a collaborative, inclusive conduct standard aligned with the Fedora community spirit.
+
+Harassment, hostility, or dismissive behavior will not be tolerated.
+
+⸻
+
+Final Note
+
+Contributing to Fedora-QUENNE means participating in a shared exploration, not delivering a finished product.
+Curiosity, humility, and rigor are valued more than certainty.
+
+Thank you for helping move the conversation forward.
+
+⸻
+
+📄 SECURITY.md
+
+Security Policy — Fedora-QUENNE
+
+⸻
+
+Security Philosophy
+
+Fedora-QUENNE is an experimental research project, not a production security platform.
+
+Security within this project is approached as:
+   •   A research topic
+   •   A design exploration
+   •   A learning opportunity
+
+Rather than guaranteeing security properties, the project aims to study, prototype, and document security-related behaviors and mechanisms.
+
+⸻
+
+Supported Versions
+
+Because Fedora-QUENNE is research-oriented:
+   •   There are no officially supported production versions
+   •   All code is considered experimental
+   •   Security hardening is best-effort and exploratory
+
+Do not deploy Fedora-QUENNE in environments that require certified or guaranteed security.
+
+⸻
+
+Reporting Security Issues
+
+If you believe you have found a security-relevant issue (e.g., privilege escalation risk, unsafe defaults, data exposure in prototypes):
+
+Please report it privately, not via public issues.
+
+Contact
+   •   Email: security@quenne-project.example
+   •   Subject: [SECURITY] Fedora-QUENNE research issue
+
+Include:
+   •   Description of the issue
+   •   Affected component
+   •   Reproduction steps (if possible)
+   •   Any assumptions or limitations
+
+⸻
+
+Disclosure Process
+	1.	Issue is acknowledged
+	2.	Scope and severity are assessed (research context)
+	3.	Mitigations or documentation updates are discussed
+	4.	Findings may be documented publicly after review
+
+Because this is a research project:
+   •   Fixes may be partial
+   •   Some issues may be documented rather than patched
+   •   Transparency is prioritized over silent resolution
+
+⸻
+
+Security Expectations
+
+What Fedora-QUENNE Does NOT Guarantee
+   •   Resistance to real-world attacks
+   •   Compliance with regulatory standards
+   •   Production-grade isolation or confidentiality
+   •   Long-term patch support
+
+What Fedora-QUENNE Aims to Explore
+   •   Adaptive security concepts
+   •   Behavioral anomaly detection
+   •   Policy-guided isolation strategies
+   •   Security observability using Linux primitives
+
+⸻
+
+Experimental Nature Warning
+
+⚠️ Important
+Fedora-QUENNE may include:
+   •   Incomplete access controls
+   •   Unsafe defaults
+   •   Debug instrumentation
+   •   Experimental kernel interactions
+
+Use only in isolated, non-critical environments.
+
+⸻
+
+Responsible Use
+
+Users and contributors are responsible for:
+   •   Evaluating risks before testing
+   •   Isolating experimental systems
+   •   Not exposing sensitive data
+   •   Complying with local laws and policies
+
+⸻
+
+Final Note
+
+Security in Fedora-QUENNE is a subject of study, not a claim of assurance.
+
+If your goal is guaranteed security, use established, audited platforms.
+If your goal is to learn how security mechanisms might evolve, you are in the right place.
